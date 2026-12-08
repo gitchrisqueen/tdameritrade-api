@@ -57,3 +57,6 @@ typings/
 priv*
 
 .DS_Store
+
+# Claude Code worktrees (subagent and --worktree checkouts): local only, never tracked.
+.claude/worktrees/
